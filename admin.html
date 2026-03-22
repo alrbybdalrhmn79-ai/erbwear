@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERB WEAR Admin</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top-bar">
+    <p>ERB WEAR Secure Management</p>
+  </header>
+
+  <main class="section">
+    <section id="loginSection" class="card">
+      <h2>Admin Login</h2>
+      <form id="loginForm" class="dashboard-form">
+        <label>Username <input name="username" required /></label>
+        <label>Password <input name="password" type="password" required /></label>
+        <button class="btn btn-primary" type="submit">Login</button>
+      </form>
+      <p id="loginMessage"></p>
+    </section>
+
+    <section id="adminSection" class="card" hidden>
+      <div style="display:flex;justify-content:space-between;gap:8px;align-items:center;">
+        <h2>Product Management</h2>
+        <button id="logoutBtn" class="btn btn-secondary" type="button">Logout</button>
+      </div>
+      <form id="productForm" class="dashboard-form">
+        <input type="hidden" name="id" />
+        <label>Product Name <input type="text" name="name" required /></label>
+        <label>Short Description <input type="text" name="description" required /></label>
+        <label>Original Price <input type="number" name="originalPrice" min="1" required /></label>
+        <label>Discounted Price <input type="number" name="discountPrice" min="1" required /></label>
+        <label>Stock <input type="number" name="stock" min="0" required /></label>
+        <label>Badge
+          <select name="badge">
+            <option>Hot Deal</option>
+            <option>Trending Now</option>
+            <option>Bestseller</option>
+          </select>
+        </label>
+        <input type="hidden" name="image" id="imageUrlInput" />
+        <label>Product Image
+          <input type="file" id="imageFileInput" accept="image/*" />
+        </label>
+        <p id="imageStatus">No image uploaded yet.</p>
+        <img id="imagePreview" class="image-preview" alt="Uploaded preview" hidden />
+        <button type="submit" class="btn btn-primary">Save Product</button>
+      </form>
+      <div id="dashboardList" class="dashboard-list"></div>
+      <hr style="border-color:#2a2a30;margin:18px 0;" />
+      <h3>Incoming Messages</h3>
+      <button id="refreshMessagesBtn" class="btn btn-secondary" type="button">Refresh Messages</button>
+      <select id="messageSelect">
+        <option value="">Select a message</option>
+      </select>
+      <textarea id="messageViewer" rows="12" readonly placeholder="Customer messages will appear here."></textarea>
+    </section>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>

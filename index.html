@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERB WEAR | Limited Offer</title>
+  <meta name="description" content="ERB WEAR - high-quality fashion with fast delivery and cash on delivery. Limited offers on trending products." />
+  <meta name="keywords" content="ERB WEAR, clothing, fashion, dropshipping, cash on delivery, Egypt" />
+  <meta property="og:title" content="ERB WEAR | Limited Offer" />
+  <meta property="og:description" content="Shop trending ERB WEAR items. Fast delivery in 3-5 days. Cash on delivery available." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#111111" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Facebook Pixel Placeholder -->
+  <!-- Replace with your real Pixel script -->
+  <!-- TikTok Pixel Placeholder -->
+  <!-- Replace with your real TikTok script -->
+</head>
+<body>
+  <header class="top-bar">
+    <p>Delivery within 3 to 5 days | Cash on Delivery Available</p>
+  </header>
+
+  <main>
+    <section class="hero section">
+      <div class="hero-content">
+        <span class="pill">LIMITED OFFER</span>
+        <h1>Get Your ERB WEAR Style Before It Sells Out</h1>
+        <p class="hero-sub">Hot deals on trending pieces. Built for comfort, designed to stand out.</p>
+        <div class="hero-offer">
+          <strong>Today Only: Up to 40% OFF</strong>
+          <p id="countdown">Offer ends in: 23:59:59</p>
+        </div>
+        <button class="btn btn-primary scroll-order">Order Now</button>
+        <p class="stock-hint">Only <span id="heroStock">18</span> pieces left for today.</p>
+      </div>
+      <div class="hero-image-wrap">
+        <img id="heroImage" src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80" alt="ERB WEAR featured outfit" class="zoomable" />
+      </div>
+    </section>
+
+    <section class="section social-proof">
+      <h2>Trusted by 1000+ Happy Customers</h2>
+      <div class="reviews">
+        <article class="card">
+          <p class="rating">★★★★★</p>
+          <p>"Amazing quality and exactly like the photos."</p>
+          <span>- Sara M.</span>
+        </article>
+        <article class="card">
+          <p class="rating">★★★★★</p>
+          <p>"Delivery was fast and fit was perfect. Ordered again!"</p>
+          <span>- Karim A.</span>
+        </article>
+        <article class="card">
+          <p class="rating">★★★★☆</p>
+          <p>"Great value for the price and smooth COD process."</p>
+          <span>- Nour H.</span>
+        </article>
+      </div>
+      <div class="customer-photos">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=400&q=80" alt="Customer style photo 1" />
+        <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=400&q=80" alt="Customer style photo 2" />
+        <img src="https://images.unsplash.com/photo-1464863979621-258859e62245?auto=format&fit=crop&w=400&q=80" alt="Customer style photo 3" />
+      </div>
+    </section>
+
+    <section class="section featured">
+      <h2>Trending Now</h2>
+      <div id="productGrid" class="product-grid"></div>
+    </section>
+
+    <section class="section why-us">
+      <h2>Why Choose ERB WEAR?</h2>
+      <div class="benefits">
+        <article class="card"><h3>High Quality</h3><p>Premium fabrics and durable stitching.</p></article>
+        <article class="card"><h3>Fast Delivery</h3><p>Receive your order in just 3-5 days.</p></article>
+        <article class="card"><h3>Easy Exchange</h3><p>Simple and customer-friendly exchange process.</p></article>
+        <article class="card"><h3>Cash on Delivery</h3><p>Pay only when your order reaches you.</p></article>
+      </div>
+    </section>
+
+    <section class="section urgency-banner">
+      <p><strong>Offer ends today.</strong> Only <span id="urgencyStock">18</span> items left in stock.</p>
+    </section>
+
+    <section id="order" class="section order-section">
+      <h2>Quick Order Form</h2>
+      <p>Fill this in under 30 seconds and confirm your order.</p>
+      <form id="orderForm" class="order-form">
+        <label>Full Name
+          <input type="text" name="fullName" required />
+        </label>
+        <label>Phone Number (required)
+          <input type="tel" name="phone" required placeholder="01XXXXXXXXX" />
+        </label>
+        <label>Governorate
+          <select name="governorate" required>
+            <option value="">Select governorate</option>
+            <option>Cairo</option>
+            <option>Giza</option>
+            <option>Alexandria</option>
+            <option>Dakahlia</option>
+            <option>Red Sea</option>
+            <option>Beheira</option>
+            <option>Fayoum</option>
+            <option>Gharbia</option>
+            <option>Ismailia</option>
+            <option>Menofia</option>
+            <option>Minya</option>
+            <option>Qaliubiya</option>
+            <option>New Valley</option>
+            <option>Suez</option>
+            <option>Aswan</option>
+            <option>Assiut</option>
+            <option>Beni Suef</option>
+            <option>Port Said</option>
+            <option>Damietta</option>
+            <option>Sharkia</option>
+            <option>South Sinai</option>
+            <option>Kafr El Sheikh</option>
+            <option>Matrouh</option>
+            <option>Luxor</option>
+            <option>Qena</option>
+            <option>North Sinai</option>
+            <option>Sohag</option>
+          </select>
+        </label>
+        <label>Detailed Address
+          <textarea name="address" rows="3" required></textarea>
+        </label>
+        <label>Size
+          <select name="size" id="orderSize" required>
+            <option value="">Select size</option>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+            <option>XL</option>
+            <option>XXL</option>
+          </select>
+        </label>
+        <label>Product
+          <select name="productName" id="orderProduct" required></select>
+        </label>
+        <button type="submit" class="btn btn-primary">Confirm Order</button>
+      </form>
+      <div class="trust-badges">
+        <span>Secure Order</span>
+        <span>Quality Assurance</span>
+        <span>Cash on Delivery</span>
+      </div>
+      <div class="export-box">
+        <h3>Latest Order (Copy for EgyMerch)</h3>
+        <textarea id="orderExport" rows="8" readonly placeholder="No order submitted yet."></textarea>
+        <button id="copyOrder" class="btn btn-secondary" type="button">Copy Order Data</button>
+      </div>
+    </section>
+
+    <section class="section faq">
+      <h2>FAQ</h2>
+      <details>
+        <summary>How long does delivery take?</summary>
+        <p>Delivery is usually within 3 to 5 days.</p>
+      </details>
+      <details>
+        <summary>Do you offer Cash on Delivery?</summary>
+        <p>Yes, Cash on Delivery is available on all orders.</p>
+      </details>
+      <details>
+        <summary>Can I exchange sizes?</summary>
+        <p>Yes, we provide an easy exchange policy.</p>
+      </details>
+    </section>
+
+  </main>
+
+  <a class="sticky-order btn btn-primary scroll-order" href="#order">Order Now</a>
+  <a class="whatsapp-float" href="https://wa.me/201000000000" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+
+  <div id="exitPopup" class="popup hidden" aria-hidden="true">
+    <div class="popup-content">
+      <button id="closePopup" class="popup-close" aria-label="Close popup">x</button>
+      <h3>Wait! Get Extra 10% OFF</h3>
+      <p>Use code <strong>ERB10</strong> when confirming your order now.</p>
+      <button class="btn btn-primary scroll-order">Claim Offer</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
